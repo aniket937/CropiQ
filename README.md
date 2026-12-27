@@ -25,7 +25,7 @@ Farmers prove a crop loss. Insurers verify it in seconds. Nobody learns anything
 5. **Settles it.** The insurer pastes one reference and gets pay / decline. No documents, no
    inspection, no disclosure.
 
-## Two front doors
+## Two front door
 
 | Role | Sees | Route |
 |------|------|-------|
